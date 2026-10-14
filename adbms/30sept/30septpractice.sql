@@ -1,7 +1,11 @@
+drop database companyDb;
 create database companyDB;
+show databases;
 use companyDB;
 create  table employees(empId int primary key,empname text,salary decimal,joinDate date);
+show tables;
 desc employees;
+
 
 create table department(deptId int primary key,deptname text);
 alter table employees add  email varchar(100);
@@ -15,7 +19,8 @@ desc department;
 alter table employees rename column empname to employeename;
 alter table employees drop column phone;
 rename table employees to employeeDetails;
-alter table department drop primary key (deptId);
+alter table department drop primary key ;
+alter table department modify deptId int primary key;
 alter table employeeDetails drop foreign key deptId;
 insert into employeeDetails values(1,"shreya",50000.0,"20-9-2026");
 desc employeeDetails;
@@ -29,6 +34,23 @@ insert into employeeDetails values(2,"sakshi",50000.0,'2026-09-10',"sakshi@gmail
                                    (5,"praveen",50000.0,'2026-09-13',"praveen@gmail.com",2);
 select * from employeeDetails;
 select * from department;
+alter table employees add age int;
+
+alter table employees add constraint check(age>20 and salary>5000);
+show create table employeeDetails;
+select * from employees;
+alter table employees add deptId int ;
+show tables;
+
+alter table employeeDetails drop constraint employeedetails_chk_1;
+
+drop table employeeDetails;
+
+drop table department;
+show tables;
+drop database companydb;
+show databases;
+
 
 
 

@@ -1,0 +1,30 @@
+open():
+to create the new file in python with following parameter
+read()
+write()
+close()
+
+
+function:
+
+read():entire string reads and return string
+readline():read lines at a time return String
+readines():read  all lines as alist retuns List pf string
+write():write single String   return None
+writelines():write list of String(multiple lines)   return None
+append():it appends the line to end
+if we use w only then it overwrites the content
+seek():move file pointer  return None
+
+tell():returns position of 
+
+by opening file using 'with' we dont require everytime to close the file so better open file using (with)
+
+creating file in our directory
+
+import os
+search for it
+
+
+writing binary data and reading binary data(wb,rb)modes
+

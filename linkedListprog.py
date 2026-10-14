@@ -59,6 +59,7 @@ class SLL:
     def middleno(self):
         temp1=self.head
         temp2=self.head
+        prev=None
 
         while(temp2 and temp2.next):
             temp1=temp1.next
@@ -66,8 +67,12 @@ class SLL:
 
         if(temp1):
             print(temp1.data)
+            prev.next=temp.next    #delete middle num after finding
+            temp=None
         else:
             print("list is empty")
+
+        
 
     def reverse(self):
         prev=None
@@ -87,6 +92,13 @@ class SLL:
             total=temp.data+temp.next.data
             print(total)
             temp=temp.next
+
+
+
+    def deletefirstandlast(self,value):
+        temp=self.head
+        
+
             
 
 
