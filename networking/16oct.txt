@@ -1,0 +1,11 @@
+Tcp/IP-4 layers communication 
+mac +virtual address=ip
+connectionless=udp
+with connection=tcp/ip
+network acces layer cheks whether connected to network or not
+
+network acces layer
+internet
+transport
+application
+

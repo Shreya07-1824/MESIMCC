@@ -1,0 +1,7 @@
+applicaions of stack:
+Function Calls 
+Recursion
+Arithmetic Expression evaluation
+Syntax parsing
+memory management
+backtracking

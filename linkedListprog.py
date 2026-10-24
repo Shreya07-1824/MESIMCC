@@ -94,9 +94,6 @@ class SLL:
             temp=temp.next
 
 
-
-    def deletefirstandlast(self,value):
-        temp=self.head
         
 
             

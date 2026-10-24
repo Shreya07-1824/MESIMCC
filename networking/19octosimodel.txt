@@ -1,0 +1,8 @@
+physical layer-
+
+data link layer
+network layer
+transport layer
+session layer
+presentation
+application layer-
