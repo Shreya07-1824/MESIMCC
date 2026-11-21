@@ -1,0 +1,14 @@
+#binary search tree 
+all the valus in left subtree <parent(root node)
+All values in right subtree>=parent
+
+Inorder:
+ where we visite the nodes from left subtree to root then right subtree
+ left subtree-->root-->right subtree
+ -it gives ascending order of elements
+
+PreOrder:
+root-->left-->right
+
+postOrder:
+left-->right-->root
