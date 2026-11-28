@@ -63,6 +63,32 @@ class BST:
             temp=temp.right
         print("\nMax:",temp.data)
 
+    def del_node(self,rt,val):
+        if rt is None:
+            return rt
+        if val <rt.data:
+            rt.left=self.del_node(rt.left,val)
+        elif val>rt.data:
+            rt.right=self.del_node(rt.right,val)
+
+        else:
+            if rt.left is None:#node with right child only
+                return rt.right
+            if rt.right is None:#node with left child only 
+                return rt.left
+            #node has both right and left child
+
+            succ=self.get_successor(rt)
+            rt.data=succ.data
+            rt.right=self.del_node(rt.right,succ.data)
+        return rt
+
+    def get_successor(self,temp):
+        temp=temp.right
+        while temp is not None and temp.left is not None :
+            temp=temp.left
+        return temp
+
     
 
 
@@ -86,4 +112,11 @@ print("\npostorder:")
 b1.postorder(b1.root)
 
 b1.findminmax(b1.root)
+
+
+b1.del_node(b1.root,450)
+
+print("Inorder:")
+b1.inorder(b1.root)
+
 
