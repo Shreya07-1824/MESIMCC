@@ -1,0 +1,11 @@
+types of graph:
+-1.weighted graphs:
+         whre each edge has a number that represents distance,cost,or time
+         ex-google map
+
+-2.unwighted graph:
+        
+
+
+based on direction there are two type:
+1.undire

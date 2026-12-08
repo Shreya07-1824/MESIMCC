@@ -28,7 +28,7 @@ class  Q:
 
     def print(self):
         if self.front==None:
-            print("empty")
+            print(" que is empty")
         else:
            temp=self.front
            while temp:
@@ -39,9 +39,9 @@ class  Q:
         if self.front:
             temp=self.front
             self.front=self.front.next
-            if self.front==None:
-               self.rear=None 
-               print("now queue is empty")  
+            # if self.front==None:
+            #    self.rear=None 
+            #    print("now queue is empty")  
             temp=None
 
 q=Q()
@@ -53,7 +53,5 @@ q.print()
 print()
 
 print("deque element from front")
-q.dequeue()
-q.dequeue()
 q.dequeue()
 q.print()

@@ -119,8 +119,27 @@ class BST:
 
 
     def get_successor(self,temp):
-         temp=temp.right
-         while temp is None:
+        temp=temp.right
+        while temp is None and temp.left is not None:
+            temp=temp.left
+        return temp
+
+
+    def search(self,val):
+        temp=self.root
+        while temp:
+            if val==temp.data:
+                print("value is present",temp.data)
+                return
+
+            elif val<temp.data:
+                 temp=temp.left
+
+            else:
+                temp=temp.right
+        print("value not found")
+            
+
                
                      
 
@@ -177,6 +196,8 @@ b1.del_node(b1.root,450)
 
 print("/n inOrder is:")
 b1.inorder(b1.root)
+
+b1.search(10)
 
 
 
